@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser-arcade-physics.min.js"></script>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <script>
+        var snd_ambience = null;
+        var layoutSize = { 'w' : 1024, 'h' : 768 };
+        var X_POSITION;
+        var Y_POSITION;
+    </script>
+    <script src="sceneMenu.js"></script>
+    <script src="scenePlay.js"></script>
+</head>
+<body>
+    <script>
+        const config = {
+            type: Phaser.AUTO,
+            width: 1024,
+            height: 768,
+            scene: [sceneMenu, scenePlay],
+            physics: {
+                default: 'arcade',
+                arcade: {
+                    gravity: { y: 0 }
+                }
+            }
+        };
+
+        const game = new Phaser.Game(config);
+    </script>
+</body>
+</html>
